@@ -1,0 +1,177 @@
+/* 
+  The universal selector applies these rules to every element.
+  box-sizing makes width and height easier to control.
+*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Styles the complete page */
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #111827;
+  color: white;
+  padding: 30px 15px;
+}
+
+/* Main app container */
+.app {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Page heading */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Search form layout */
+.search-form {
+  display: flex;
+  max-width: 650px;
+  margin: 0 auto 25px;
+  gap: 10px;
+}
+
+/* Search input */
+.search-form input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Search button */
+.search-form button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Button hover effect */
+.search-form button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Message area for loading and error messages */
+#message {
+  min-height: 25px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #cbd5e1;
+}
+
+/* 
+  Creates a responsive grid.
+  The cards automatically adjust based on screen width.
+*/
+.results {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(230px, 1fr)
+  );
+  gap: 20px;
+}
+
+/* Individual movie/show card */
+.movie-card {
+  overflow: hidden;
+  background-color: #1f2937;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Poster image */
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  display: block;
+  object-fit: cover;
+  background-color: #374151;
+}
+
+/* Text area inside the card */
+.movie-info {
+  padding: 16px;
+}
+
+/* Movie/show name */
+.movie-info h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* General text inside cards */
+.movie-info p {
+  color: #cbd5e1;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Rating text */
+.rating {
+  color: #facc15 !important;
+  font-weight: bold;
+}
+
+/* Smaller summary text */
+.summary {
+  font-size: 14px;
+}
+
+/* Mobile styles */
+@media (max-width: 600px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  .movie-card img {
+    height: 380px;
+  }
+}
+
+.history-section {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.history-section h2 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+#searchHistory {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#searchHistory button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #374151;
+  color: white;
+  cursor: pointer;
+}
+
+#searchHistory button:hover {
+  background-color: #4b5563;
+}
